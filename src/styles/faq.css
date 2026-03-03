@@ -1,0 +1,53 @@
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.faq-q {
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  background: var(--surface2);
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+  user-select: none;
+}
+
+.faq-q:hover {
+  background: rgba(79, 142, 247, 0.08);
+}
+
+.faq-a {
+  padding: 0 20px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.faq-a.open {
+  max-height: 200px;
+  padding: 14px 20px 18px;
+}
+
+.faq-arrow {
+  transition: transform 0.3s;
+  color: var(--accent);
+}
+
+.faq-arrow.open {
+  transform: rotate(180deg);
+}

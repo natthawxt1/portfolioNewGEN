@@ -1,0 +1,42 @@
+.links-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.link-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  color: var(--text);
+}
+
+.link-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 20px rgba(79, 142, 247, 0.12);
+  transform: translateY(-2px);
+}
+
+.link-icon {
+  font-size: 24px;
+}
+
+.link-label {
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.link-sub {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}

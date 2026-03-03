@@ -1,0 +1,58 @@
+.matrix-bg {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+  background: #0a0a0a;
+}
+
+/* Light mode background */
+html:not(.dark) .matrix-bg {
+  background: #ffffff;
+}
+
+.matrix-column {
+  transition: opacity 0.4s ease;
+  position: absolute;
+  top: 0;
+  font-family: monospace;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  animation: floatY 20s ease-in-out infinite alternate;
+}
+
+
+/* Dark mode */
+html.dark .matrix-column {
+  color: #ffffff;
+  opacity: 0.25;
+  text-shadow: 0 0 10px rgba(255,255,255,0.7);
+}
+
+/* Light mode */
+html:not(.dark) .matrix-column {
+  color: #000000;
+  opacity: 0.15;
+  text-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+
+@keyframes floatY {
+  from {
+    transform: translateY(-20%);
+  }
+  to {
+    transform: translateY(120%);
+  }
+}
+/*ปรับตัวอักษร */
+@keyframes floatY {
+  0% {
+    transform: translateY(-100vh);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
