@@ -153,3 +153,14 @@
   filter: brightness(1.3);
   box-shadow: 0 0 6px rgba(40, 200, 64, 0.7);
 }
+
+html:not(.dark) .float-window {
+  background: rgba(255,255,255,0.85);
+  border-color: rgba(0,0,0,0.1);
+  box-shadow: 0 32px 80px rgba(0,0,0,0.15);
+}
+
+html:not(.dark) .float-titlebar {
+  background: rgba(0,0,0,0.03);
+  border-bottom-color: rgba(0,0,0,0.07);
+}

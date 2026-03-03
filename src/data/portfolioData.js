@@ -1,3 +1,5 @@
+import { label } from "framer-motion/client";
+
 // ─── Personal Info ─────────────────────────────────────────────
 export const PERSON = {
   name: "Natthawat Auto",
@@ -80,10 +82,38 @@ export const LINKS = [
 
 // Social icons shown in footer
 export const SOCIALS = [
-  { icon: "📸", href: "https://instagram.com", label: "Instagram" },
-  { icon: "🐦", href: "https://twitter.com", label: "Twitter" },
-  { icon: "💼", href: "https://linkedin.com", label: "LinkedIn" },
-  { icon: "🐙", href: "https://github.com", label: "GitHub" },
+  {
+    label: "Instagram",
+    href: "https://instagram.com/O.antw",
+    icon: `<svg viewBox = "0 0 24 24" >fill="none" stroke="currentColor" strokeWidth="1.5">
+      <rect x="2" y="2" width="20" height="20" rx="5"/>
+      <circle cx="12" cy="12" r="5"/>
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+    </svg>`,
+  },
+  {
+    label: "GitHub",
+    href: "https://github.com/natthawxt1",
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
+    </svg>`,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/natthawat-inthasuwan-4a80943a5/",
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <rect x="2" y="2" width="20" height="20" rx="4"/>
+      <path d="M7 10v7M7 7v.01M11 17v-4c0-1.5 3-1.5 3 0v4M11 10v7"/>
+    </svg>`,
+  },
+  /*/{
+    label: "Twitter / X",
+    href: "https://twitter.com/your_username",
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <path d="M4 4l16 16M4 20L20 4"/>
+      <path d="M4 4h4l12 16h-4"/>
+    </svg>`,
+  },*/
 ];
 
 // ─── FAQ ───────────────────────────────────────────────────────

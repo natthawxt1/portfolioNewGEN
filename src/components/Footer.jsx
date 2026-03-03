@@ -20,8 +20,8 @@ export default function Footer() {
             rel="noreferrer"
             whileHover={{ y: -4, scale: 1.1 }}
             whileTap={{ scale: 0.92 }}
+            dangerouslySetInnerHTML={{__html:icon}}
           >
-            {icon}
           </motion.a>
         ))}
       </motion.div>
