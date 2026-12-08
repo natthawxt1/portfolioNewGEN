@@ -76,7 +76,7 @@ export const PROJECTS = [
     desc: "Receiving, storage and picking steps turned into screen flows. Works end to end online.",
     role: "Team of 3 (DES422). I led the React/TypeScript frontend.",
     tags: ["Figma", "React", "TypeScript", "PostgreSQL"],
-    url: "https://www.figma.com/design/Q6uWUVCiUzuhLNmveMU5yX/WAREHOUSE-MANAGEMENT-SYSTEM--Community-",
+    url: "https://www.figma.com/design/KA2Ftg4ShEFN6SVlXMeOY3/WMS_DES484",
     live: "https://des422-wms.netlify.app",
     images: [],
   },
