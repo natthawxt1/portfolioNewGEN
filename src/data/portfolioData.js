@@ -1,19 +1,18 @@
-import { label } from "framer-motion/client";
 
 // ─── Personal Info ─────────────────────────────────────────────
 export const PERSON = {
-  name: "Natthawat Auto",
+  name: "Natthawat Inthasuwan",
   firstName: "Natthawat",
-  initials: "It's me",
+  initials: "NI",
   avatar: "./photo/avatar.jpg",
-  tagline: "Web Developer · Software-eng student · SIIT-Stundent",
-  roles: ["Web Developer", " Software-eng student", "SIIT-Stundent"],
+  tagline: "UX/UI · Product · System Analyst · SIIT Digital Engineering",
+  roles: ["UX/UI & Product", "System Analyst", "Digital Engineering @ SIIT"],
   bio: [
-    "Hi, I'm Natthawxt — a creative and product-driven web developer who enjoys transforming ideas into clean, user-centered digital experiences.",
-    "I’m currently a 3rd-year Digital Engineering student at SIIT with hands-on experience in full-stack development, AI prototypes, and cloud-based systems. I enjoy building end-to-end solutions — from backend services and system workflows to interactive, responsive dashboards that solve real problems.",
-    "I’m a fast learner who takes ownership of my work, enjoys exploring new technologies, and collaborates effectively with diverse teams to turn concepts into practical, scalable solutions."
+    "Hi, I'm Natthawat (Tomato). I like solving problems and finding solutions that really fit what users need.",
+    "I'm a 4th-year Digital Engineering student at SIIT, Thammasat University. In team projects I am usually the UX/UI person: I find the problem, write the requirements, design user flows and screens in Figma, and explain how the system works.",
+    "I also understand the dev side (APIs, PostgreSQL, Docker, AWS), so I can talk with developers and see which way a solution can go.",
   ],
-  year: 2025,
+  year: 2026,
 };
 
 // ─── Skills ────────────────────────────────────────────────────
@@ -46,38 +45,48 @@ export const SKILLS = [
   },
 ];
 
-// ─── Projects ──────────────────────────────────────────────────
+// ─── Projects (case studies) ───────────────────────────────────
 export const PROJECTS = [
   {
-    icon: "🛍️",
-    name: "ShopFlow",
-    desc: "Full-stack e-commerce platform with real-time inventory and payment integration.",
-    tags: ["React", "Node.js", "MongoDB"],
-    url: "#",
+    icon: "🏢", name: "Smart Condo Reporting System",
+    desc: "Residents report repairs in LINE, admin assigns teams and tracks late jobs (SLA), repair team uploads proof photos.",
+    role: "Team project (DES424). My part: requirements for 3 user types, ticket status mapping, UX/UI in Figma, JIRA backlog.",
+    tags: ["Figma", "LINE OA / LIFF", "JIRA", "AWS"],
+    url: "https://www.figma.com/design/fyCqWzJBuPFBb1zvEIXpJD/New-condo",
+    images: ["figure4-ticket-lifecycle.png","02-resident-chat-welcome.png","05-resident-FR1.1-form-filled.png","22-resident-FR4.3-status-updates.png","09-admin-FR5.1-overview.png","11-admin-FR4.2-overdue-escalate.png","20-staff-FR3.3-proof-uploaded.png"],
   },
   {
-    icon: "🎵",
-    name: "BeatStream",
-    desc: "Music streaming app with personalized playlists and social sharing.",
-    tags: ["Next.js", "Prisma", "Tailwind"],
-    url: "#",
+    icon: "🏦", name: "Banking App Home Redesign",
+    desc: "Redesign of Krungthai NEXT Home. Users want to see their balance fast, but it was hidden in a pull-down.",
+    role: "Solo UX/UI test. Interviewed 2 user groups, made personas, compared 3 layouts, added balance card and coach-mark tips.",
+    tags: ["Figma", "User Interviews", "Personas", "Fintech"],
+    url: "https://www.figma.com/design/c0hOse8pKudyHl6VuJy7JI/Natthawat-Inthasuwan---Redesign-test",
+    images: ["before-after-C2.png","home-C3-balance.png","home-C3-coach.png"],
   },
   {
-    icon: "🗺️",
-    name: "TravelLog",
-    desc: "Interactive travel journal with map visualization and photo albums.",
-    tags: ["React", "MapboxGL", "Firebase"],
-    url: "#",
+    icon: "🥗", name: "F&B Forecast & Waste – Store Manager UI",
+    desc: "Stores run out of food in the day but throw food away at night. Screens for forecast vs. actual, waste and shortage alerts.",
+    role: "ERP project. Business process analysis, Store Manager screens in Figma, API to bring sales data in automatically.",
+    tags: ["Figma", "ERP", "Forecast", "API"],
+    url: "https://www.figma.com/design/ZG7uEoyK3a59nPb6w9FJdp/F-B-Forecast---Waste-%E2%80%93-Store-Manager-UI",
+    images: [],
+  },
+  {
+    icon: "📦", name: "Warehouse Management System",
+    desc: "Receiving, storage and picking steps turned into screen flows. Works end to end online.",
+    role: "Team of 3 (DES422). I led the React/TypeScript frontend.",
+    tags: ["Figma", "React", "TypeScript", "PostgreSQL"],
+    url: "https://www.figma.com/design/Q6uWUVCiUzuhLNmveMU5yX/WAREHOUSE-MANAGEMENT-SYSTEM--Community-",
+    live: "https://des422-wms.netlify.app",
+    images: [],
   },
 ];
 
 // ─── Social / Links ────────────────────────────────────────────
 export const LINKS = [
-  { icon: "🐙", label: "GitHub", sub: "github.com/swapnilnegi", href: "https://github.com" },
-  { icon: "💼", label: "LinkedIn", sub: "linkedin.com/in/swapnil", href: "https://linkedin.com" },
-  { icon: "🎵", label: "Spotify", sub: "Music picks", href: "#" },
-  { icon: "📸", label: "Instagram", sub: "@swapnil.travels", href: "https://instagram.com" },
-  { icon: "🌐", label: "Portfolio", sub: "swapnil.dev", href: "#" },
+  { icon: "🐙", label: "GitHub", sub: "github.com/natthawxt1", href: "https://github.com/natthawxt1" },
+  { icon: "💼", label: "LinkedIn", sub: "linkedin.com/in/natthawat-inthasuwan", href: "https://www.linkedin.com/in/natthawat-inthasuwan" },
+  { icon: "✉️", label: "Email", sub: "natthawxt1@gmail.com", href: "mailto:natthawxt1@gmail.com" },
 ];
 
 // Social icons shown in footer
@@ -118,22 +127,10 @@ export const SOCIALS = [
 
 // ─── FAQ ───────────────────────────────────────────────────────
 export const FAQS = [
-  {
-    q: "Are you available for freelance?",
-    a: "Yes! I'm currently open to freelance projects. Feel free to reach out via the contact section.",
-  },
-  {
-    q: "What's your typical turnaround?",
-    a: "For small to medium projects, typically 1–3 weeks. Larger applications may take 4–8 weeks depending on complexity.",
-  },
-  {
-    q: "Do you work with international clients?",
-    a: "Absolutely! I've worked with clients across Asia, Europe, and North America. Time zones are no barrier.",
-  },
-  {
-    q: "What tools do you use for design?",
-    a: "I primarily use Figma for UI/UX design, paired with modern CSS frameworks for implementation.",
-  },
+  { q: "What role are you looking for?", a: "An internship in UX/UI, product, or system analyst work, 4 Jan – 14 May 2027." },
+  { q: "What do you usually do in a team?", a: "I find the problem, write requirements, design flows and screens in Figma, and work with developers to build them." },
+  { q: "Can you code?", a: "Yes. I have built with React, TypeScript, Node.js and PostgreSQL, and deployed with Docker and AWS." },
+  { q: "What tools do you use?", a: "Figma, JIRA, Notion, draw.io, Postman, Git." },
 ];
 
 // ─── Nav config ────────────────────────────────────────────────
@@ -142,5 +139,5 @@ export const NAV_ITEMS = [
   { key: "work", icon: "💼", label: "Work" },
   { key: "links", icon: "🔗", label: "Links" },
   { key: "faq", icon: "❓", label: "FAQ" },
-  { key: "contact", icon: "✉️", label: "Contact" },
+  { key: "resume", icon: "📄", label: "My Resume" },
 ];

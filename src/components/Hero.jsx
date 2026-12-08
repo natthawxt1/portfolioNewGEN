@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { PERSON } from "../data/portfolioData";
+import TypingName from "./TypingName";
 
 const container = {
   hidden: {},
@@ -22,7 +23,7 @@ export default function Hero() {
         ✦ Welcome to my portfolio ✦
       </motion.p>
       <motion.h1 className="hero-name" variants={item}>
-        Hi, I'm <span>{PERSON.firstName}</span>
+        Hi, I'm <TypingName text={PERSON.firstName} />
       </motion.h1>
       <motion.p className="hero-tagline" variants={item}>
         {PERSON.tagline}

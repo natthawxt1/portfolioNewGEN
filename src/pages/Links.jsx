@@ -1,30 +1,11 @@
-import { motion } from "framer-motion";
-import { LINKS } from "../data/portfolioData";
+import Bento from "../components/Bento";
 
-const grid = { hidden:{}, visible:{ transition:{ staggerChildren:0.07 } } };
-const item = {
-  hidden:{ opacity:0, scale:0.9 },
-  visible:{ opacity:1, scale:1, transition:{ type:"spring", stiffness:340, damping:24 } },
-};
+const ITEMS = [
+  { label: "Code", title: "GitHub", desc: "Projects and coursework: React, Node.js, PostgreSQL, Docker.", href: "https://github.com/natthawxt1" },
+  { label: "Career", title: "LinkedIn", desc: "linkedin.com/in/natthawat-inthasuwan", href: "https://www.linkedin.com/in/natthawat-inthasuwan" },
+  { label: "Contact", title: "Email", desc: "natthawxt1@gmail.com", href: "mailto:natthawxt1@gmail.com" },
+  { label: "Design", title: "Figma – Smart Condo", desc: "Resident, admin and repair team screens.", href: "https://www.figma.com/design/fyCqWzJBuPFBb1zvEIXpJD/New-condo" },
+  { label: "Live", title: "WMS Web App", desc: "des422-wms.netlify.app", href: "https://des422-wms.netlify.app" },
+];
 
-export default function Links() {
-  return (
-    <motion.div className="links-grid" variants={grid} initial="hidden" animate="visible">
-      {LINKS.map(({ icon, label, sub, href }) => (
-        <motion.a
-          key={label} href={href} className="link-card"
-          target="_blank" rel="noreferrer"
-          variants={item}
-          whileHover={{ y:-3, scale:1.02 }}
-          whileTap={{ scale:0.97 }}
-        >
-          <span className="link-icon">{icon}</span>
-          <div>
-            <div className="link-label">{label}</div>
-            <div className="link-sub">{sub}</div>
-          </div>
-        </motion.a>
-      ))}
-    </motion.div>
-  );
-}
+export default function Links() { return <Bento items={ITEMS} layout="links" />; }

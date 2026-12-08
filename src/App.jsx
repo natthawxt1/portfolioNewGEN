@@ -7,10 +7,12 @@ import "./styles/components.css";
 
 import Background  from "./components/Background";
 import Hero    from "./components/Hero";
-import NavBar  from "./components/NavBar";
+import MagnificationDock from "./components/MagnificationDock";
+import PageGlow from "./components/PageGlow";
+import "./styles/theme.css";
+import { NAV_ITEMS } from "./data/portfolioData";
 import Footer  from "./components/Footer";
 import FloatWindow from "./components/FloatWindow";
-import ThemeToggle from "./components/ThemeToggle";
 
 import About   from "./pages/About";
 import Skills  from "./pages/Skills";
@@ -18,8 +20,11 @@ import Work    from "./pages/Work";
 import Links   from "./pages/Links";
 import FAQ     from "./pages/FAQ";
 import Contact from "./pages/Contact";
+import Resume  from "./pages/Resume";
+import { DOCK_ICONS } from "./components/DockIcons";
+import { useGlowingEdge, GlowLayers } from "./components/GlowingEdge";
 
-const PAGES = { about: About, skills: Skills, work: Work, links: Links, faq: FAQ, contact: Contact };
+const PAGES = { about: About, skills: Skills, work: Work, links: Links, faq: FAQ, contact: Contact, resume: Resume };
 
 const SPAWN_OFFSETS = {
   about:   { x: 40,  y: 60  },
@@ -28,10 +33,12 @@ const SPAWN_OFFSETS = {
   links:   { x: 70,  y: 70  },
   faq:     { x: 45,  y: 90  },
   contact: { x: 60,  y: 80  },
+  resume:  { x: 65,  y: 60  },
 };
 
 export default function App() {
-  const [mode, setMode] = useState("light");
+  const [mode] = useState("dark");
+  const glow = useGlowingEdge();
   const [openWindows, setOpenWindows] = useState({});
   const [zOrder, setZOrder] = useState([]);
 
@@ -52,18 +59,24 @@ export default function App() {
   return (
     <div className="portfolio">
       <Background theme={mode} />
-      <ThemeToggle />
+      <PageGlow />
 
       
 
       <motion.main
-        className="main-card"
+        className="main-card ge-card ge-inner"
+        ref={glow.ref}
+        onPointerMove={glow.onPointerMove}
         initial={{ opacity: 0, y: 30, scale: 0.96 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ type: "spring", stiffness: 260, damping: 28, delay: 0.05 }}
       >
+        <GlowLayers />
         <Hero />
-        <NavBar active={null} onChange={openPanel} />
+        <MagnificationDock
+          items={NAV_ITEMS.map(n => ({ ...n, icon: DOCK_ICONS[n.key], onClick: () => openPanel(n.key) }))}
+          activeKey={zOrder[zOrder.length - 1] ?? null}
+        />
       </motion.main>
 
       <div className="portfolio-footer">

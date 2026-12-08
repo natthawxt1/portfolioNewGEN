@@ -65,3 +65,11 @@
   font-size: 18px;
   align-self: center;
 }
+
+.case { overflow: hidden; }
+.case-role { font-size: 13px; line-height: 1.6; margin: 12px 0 10px; }
+.case-shots { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
+.case-shots a { flex: none; scroll-snap-align: start; }
+.case-shots img { height: 220px; border-radius: 10px; border: 1px solid var(--border); display: block; }
+.case-links { display: flex; gap: 16px; margin-top: 10px; }
+.case-links a { color: var(--accent); font-size: 13px; font-weight: 600; text-decoration: none; }

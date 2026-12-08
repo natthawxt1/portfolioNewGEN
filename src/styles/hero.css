@@ -27,7 +27,7 @@
   animation-delay: 0.4s;
 }
 
-.hero-name span {
+.hero-name > span:not(.tn) {
   background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

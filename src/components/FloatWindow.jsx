@@ -9,6 +9,7 @@ const WINDOW_TITLES = {
   links: "Links",
   faq: "FAQ",
   contact: "Contact Me",
+  resume: "My Resume",
 };
 
 const spring = { type: "spring", stiffness: 380, damping: 32, mass: 0.8 };
